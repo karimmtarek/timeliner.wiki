@@ -18,3 +18,7 @@ At this point when you sign in, by default your timeline will be in 'maintenance
 5. If you want to add links to your social media profiles, click on 'Add a link' button in the 'Social media links' section, then pick a site and add the full url to your profile there, if you want to add another link do that again.
 6. For now the Phone, Location, and Skills are not used by the front-end of the application so you can just ignore them for now.
 7. When you are finished, click on the 'Update' button.
+
+Now you should be able to see the 'Maintenance mode' section in the sidebar, click on 'view timeline' link to check out your timeline, if you are happy with the way it looks you can turn 'Maintenance mode' offline so others can view your timeline, otherwise move to the next section 'Milestones'
+
+### Milestones
