@@ -13,16 +13,14 @@ At this point when you sign in, by default your timeline will be in 'maintenance
 
 _**Note about the avatar picture:** to set your avatar picture you need to create an account with [Gravatar](https://gravatar.com) and use the same email, to sign-up with Timeliner._
 
-1. Click on 'view timeline' link, as you can see there isn't much, so let's fix that
-![View timeline](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/view_timeline_link.png)
-2. Start by filling your 'first name, last name, description and bio'
-3. If you have a blog that you want to link to, just add the url in the 'blog url' field
-4. If you want to display the availability message, then click on the 'Available' check box and fill the 'Availability message' field
-5. If you want to add links to your social media profiles, click on 'Add a link' button in the 'Social media links' section, then pick a site and add the full url to your profile there, if you want to add another link do that again.
+1. Click on 'view timeline' link, as you can see there isn't much, so let's fix that<br>![View timeline](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/view_timeline_link.png)
+2. Start by filling your 'first name, last name, description and bio'<br>![filling your first name, last name, description and bio](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/fill_name_desc_bio.png)
+3. If you have a blog that you want to link to, just add the url in the 'blog url' field<br>![Blog field](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/blog_field.png)
+4. If you want to display the availability message, then click on the 'Available' check box and fill the 'Availability message' field<br>![Availability message](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/available_freelance_work.png)
+5. If you want to add links to your social media profiles, click on 'Add a link' button in the 'Social media links' section, then pick a site and add the full url to your profile there, if you want to add another link do that again.<br>![Add social media links](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/social_media_links.png)
 6. For now the Phone, Location, and Skills are not used by the front-end of the application so you can just ignore them for now.
 7. When you are finished, click on the 'Update' button.
-
-Now you should be able to see the 'Maintenance mode' section in the sidebar, click on 'view timeline' link to check out your timeline, if you are happy with the way it looks you can turn 'Maintenance mode' offline so others can view your timeline, otherwise move to the next section 'Milestones'
+8. You'll be redirected to the 'User Information' page, and now you should be able to see the 'Maintenance mode' section in the sidebar, click on 'view timeline' link to check out your timeline, if you are happy with the way it looks you can turn 'Maintenance mode' offline so you can share your timeline link with others, otherwise move to the next section 'Milestones' to finish your timeline.
 
 ### Milestones
 Think of a milestone as a position in your career or an education or whatever significant happened in your career, and your career as the timeline, now let's create your first milestone:
@@ -36,7 +34,7 @@ Note: The milestone with the newest staring date will be at the top of the page,
 ### Projects
 1. Click on 'Project' link in the sidebar.
 2. Fill in the form, make sure you fill all the required fields(marked with *).
-3. If you want to add screenshots to your project, click on 'Add a screenshot' button in the 'Screenshots' section, then pick an image to upload from your computer, and add a description to it if you want, repeat this if you want to add more screenshots.<br>[https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/screenshots_section.png](Add a screenshot)
+3. If you want to add screenshots to your project, click on 'Add a screenshot' button in the 'Screenshots' section, then pick an image to upload from your computer, and add a description to it if you want, repeat this if you want to add more screenshots.<br>![Add a screenshot](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/screenshots_section.png)
 3. Once you are done filling the fields click on 'Create' button.
 4. You'll be redirected to the 'Projects' page where you can view all your projects.
 
