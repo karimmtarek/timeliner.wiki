@@ -11,6 +11,8 @@
 ### User Information
 At this point when you sign in, by default your timeline will be in 'maintenance mode', which means no one but you can view it, and as long as you didn't fill your user information you can't get out of 'maintenance mode', so let's have a look:
 
+_**Note about the avatar picture:** to set your avatar picture you need to create an account with [Gravatar](https://gravatar.com) and use the same email, to sign-up with Timeliner._
+
 1. Click on 'view timeline' link, as you can see there isn't much, so let's fix that
 ![View timeline](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/view_timeline_link.png)
 2. Start by filling your 'first name, last name, description and bio'
@@ -23,3 +25,16 @@ At this point when you sign in, by default your timeline will be in 'maintenance
 Now you should be able to see the 'Maintenance mode' section in the sidebar, click on 'view timeline' link to check out your timeline, if you are happy with the way it looks you can turn 'Maintenance mode' offline so others can view your timeline, otherwise move to the next section 'Milestones'
 
 ### Milestones
+Milestones were the core idea behind Timeliner, I thought of each position in my career or education or whatever significant happened in my career as a milestone, and the whole career as the timeline, now let's create our first milestone:
+1. Click on 'Milestone' link in the sidebar.
+2. Fill the fields, only 'Title, Location, and Company' are required, though it's better to add a description and set the start/end dates, your milestone will look better and more informative in your timeline.
+3. Once you are done filling the fields click on 'Create' button.
+4. You'll be redirected to the 'Milestones' page where you can view all your milestones.
+Note: The milestone with the newest staring date will be at the top while the one with the oldest will be at the bottom.
+
+### Delete your account
+If at any point you are not happy with Timeliner you can delete your account: 
+
+1. Click on 'delete your account' link at the bottom left of the page <br> ![Delete your account](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/delete_account.png)
+2. Click on 'YES, Delete my account.' button, then confirm it. <br> ![Yes, delete my account](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/delete_account_page.png)
+3. Your account will be deleted and you'll be signed out of the application, now if you try to go to your timeline you'll get a "We couldn't find that user" page.
