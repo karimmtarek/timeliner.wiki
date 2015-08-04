@@ -36,7 +36,7 @@ Note: The milestone with the newest staring date will be at the top of the page,
 ### Projects
 1. Click on 'Project' link in the sidebar.
 2. Fill in the form, make sure you fill all the required fields(marked with *).
-3. If you want to add screenshots to your project, click on 'Add a screenshot' button in the 'Screenshots' section, then pick an image to upload from your computer, and add a description to it if you want.
+3. If you want to add screenshots to your project, click on 'Add a screenshot' button in the 'Screenshots' section, then pick an image to upload from your computer, and add a description to it if you want, repeat this if you want to add more screenshots.<br>[https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/screenshots_section.png](Add a screenshot)
 3. Once you are done filling the fields click on 'Create' button.
 4. You'll be redirected to the 'Projects' page where you can view all your projects.
 
