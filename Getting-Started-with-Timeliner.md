@@ -25,12 +25,25 @@ _**Note about the avatar picture:** to set your avatar picture you need to creat
 Now you should be able to see the 'Maintenance mode' section in the sidebar, click on 'view timeline' link to check out your timeline, if you are happy with the way it looks you can turn 'Maintenance mode' offline so others can view your timeline, otherwise move to the next section 'Milestones'
 
 ### Milestones
-Milestones were the core idea behind Timeliner, I thought of each position in my career or education or whatever significant happened in my career as a milestone, and the whole career as the timeline, now let's create our first milestone:
+Think of a milestone as a position in your career or an education or whatever significant happened in your career, and your career as the timeline, now let's create your first milestone:
+
 1. Click on 'Milestone' link in the sidebar.
 2. Fill the fields, only 'Title, Location, and Company' are required, though it's better to add a description and set the start/end dates, your milestone will look better and more informative in your timeline.
 3. Once you are done filling the fields click on 'Create' button.
 4. You'll be redirected to the 'Milestones' page where you can view all your milestones.
-Note: The milestone with the newest staring date will be at the top while the one with the oldest will be at the bottom.
+Note: The milestone with the newest staring date will be at the top of the page, while the ones with the oldest will be at the bottom of the page.
+
+### Projects
+1. Click on 'Project' link in the sidebar.
+2. Fill in the form, make sure you fill all the required fields(marked with *).
+3. If you want to add screenshots to your project, click on 'Add a screenshot' button in the 'Screenshots' section, then pick an image to upload from your computer, and add a description to it if you want.
+3. Once you are done filling the fields click on 'Create' button.
+4. You'll be redirected to the 'Projects' page where you can view all your projects.
+
+Note: The project with the newest published on date will be at the top of the page, while the ones with the oldest will be at the bottom of the page.
+
+### Contact Form
+All messages will be sent to the email you used to signed up with Timeliner.
 
 ### Delete your account
 If at any point you are not happy with Timeliner you can delete your account: 
