@@ -12,6 +12,7 @@
 At this point when you sign in, by default your timeline will be in 'maintenance mode', which means no one but you can view it, and as long as you didn't fill your user information you can't get out of 'maintenance mode', so let's have a look:
 
 1. Click on 'view timeline' link, as you can see there isn't much, so let's fix that
+![View timeline](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/view_timeline_link.png)
 2. Start by filling your 'first name, last name, description and bio'
 3. If you have a blog that you want to link to, just add the url in the 'blog url' field
 4. If you want to display the availability message, then click on the 'Available' check box and fill the 'Availability message' field
