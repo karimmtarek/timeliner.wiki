@@ -8,10 +8,12 @@
 5. Confirm your email, by clicking on 'Confirm my account' link in the email you received.
 6. Sign in
 
+_**Note about the avatar picture:** to set your avatar picture you need to create an account with [Gravatar](https://gravatar.com) and use the same email, to sign-up with Timeliner._
+
+_**Markdown:** you can create emphasis, lists, links within your bio or description using [markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet), it's possible to create other html elements like H1, though you shouldn't as it's not accounted for in the design, doing so you'll miss-up your portfolio, so chose wisely._
+
 ### User Information
 At this point when you sign in, by default your timeline will be in 'maintenance mode', which means no one but you can view it, and as long as you didn't fill your user information you can't get out of 'maintenance mode', so let's have a look:
-
-_**Note about the avatar picture:** to set your avatar picture you need to create an account with [Gravatar](https://gravatar.com) and use the same email, to sign-up with Timeliner._
 
 1. Click on 'view timeline' link, as you can see there isn't much, so let's fix that<br>![View timeline](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/view_timeline_link.png)
 2. Start by filling your 'first name, last name, description and bio'<br>![filling your first name, last name, description and bio](https://dl.dropboxusercontent.com/u/47721963/timeliner-wiki/fill_name_desc_bio.png)
